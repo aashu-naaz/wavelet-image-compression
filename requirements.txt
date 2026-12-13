@@ -1,0 +1,4 @@
+numpy
+PyWavelets
+matplotlib
+scikit-image
